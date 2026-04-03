@@ -1,5 +1,7 @@
 # Semgrep MR → HTML findings report
 
+**Note**: This is an unofficial tool, provided as-is. If you have improvements to share, feel free to collaborate!
+
 Command-line tool: given a **merge/pull request** or **branch** in a Semgrep-backed repo, it calls the Semgrep **Findings** and **Secrets** APIs, aligns rows with Git **ref** patterns your SCM uses for MRs, and writes an **HTML** report (and optional **JSON**). When an MR number is present, it can also match a **recent CI scan** (~30 days) from Semgrep’s scan history.
 
 Requires a Semgrep Team or Enterprise [API token](https://semgrep.dev/docs/semgrep-appsec-platform/semgrep-api).
